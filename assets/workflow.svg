@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <style>
+    .sans { font-family: 'Google Sans', 'Product Sans', 'Roboto', 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Google Sans Mono', 'Roboto Mono', 'JetBrains Mono', Consolas, monospace; }
+    .hdr { font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #5F6368; }
+    .stitle { font-size: 17px; font-weight: 700; fill: #202124; }
+    .ssub { font-size: 12px; fill: #5F6368; }
+    .snum { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+    @keyframes travelDot {
+      0% { transform: translateX(0px); opacity: 0; }
+      8% { opacity: 1; }
+      92% { opacity: 1; }
+      100% { transform: translateX(870px); opacity: 0; }
+    }
+    .runner { animation: travelDot 5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="20" fill="#F8F9FA" stroke="#DADCE0" stroke-width="1.5" />
+
+  <text x="40" y="38" class="sans hdr">COMMAND WORKFLOW</text>
+  <text x="1160" y="38" text-anchor="end" class="mono hdr">AUTH -&gt; LIST -&gt; PR -&gt; AI</text>
+  <line x1="40" y1="54" x2="1160" y2="54" stroke="#E8EAED" stroke-width="1" />
+
+  <line x1="165" y1="108" x2="1035" y2="108" stroke="#DADCE0" stroke-width="4" stroke-linecap="round" />
+  <circle cx="165" cy="108" r="7" fill="#1A73E8" class="runner" />
+
+  <g transform="translate(165, 108)">
+    <circle cx="0" cy="0" r="24" fill="#1A73E8" />
+    <text x="0" y="5" text-anchor="middle" class="sans snum">01</text>
+    <text x="0" y="52" text-anchor="middle" class="sans stitle">Authorize</text>
+    <text x="0" y="72" text-anchor="middle" class="mono ssub">GitHub OAuth2</text>
+  </g>
+
+  <g transform="translate(455, 108)">
+    <circle cx="0" cy="0" r="24" fill="#34A853" />
+    <text x="0" y="5" text-anchor="middle" class="sans snum">02</text>
+    <text x="0" y="52" text-anchor="middle" class="sans stitle">Browse</text>
+    <text x="0" y="72" text-anchor="middle" class="mono ssub">list</text>
+  </g>
+
+  <g transform="translate(745, 108)">
+    <circle cx="0" cy="0" r="24" fill="#FBBC04" />
+    <text x="0" y="5" text-anchor="middle" class="sans snum">03</text>
+    <text x="0" y="52" text-anchor="middle" class="sans stitle">Open PR</text>
+    <text x="0" y="72" text-anchor="middle" class="mono ssub">pr</text>
+  </g>
+
+  <g transform="translate(1035, 108)">
+    <circle cx="0" cy="0" r="24" fill="#EA4335" />
+    <text x="0" y="5" text-anchor="middle" class="sans snum">04</text>
+    <text x="0" y="52" text-anchor="middle" class="sans stitle">AI Draft</text>
+    <text x="0" y="72" text-anchor="middle" class="mono ssub">ai &lt;diff&gt;</text>
+  </g>
+</svg>

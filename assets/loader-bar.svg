@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="1200" height="10">
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-320px); }
+      100% { transform: translateX(1200px); }
+    }
+    .bar { animation: glide 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  </style>
+  <defs>
+    <clipPath id="track">
+      <rect x="0" y="2" width="1200" height="6" rx="3" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="2" width="1200" height="6" rx="3" fill="#F1F3F4" />
+  <g clip-path="url(#track)">
+    <g class="bar">
+      <rect x="0" y="2" width="80" height="6" fill="#1A73E8" />
+      <rect x="80" y="2" width="80" height="6" fill="#EA4335" />
+      <rect x="160" y="2" width="80" height="6" fill="#FBBC04" />
+      <rect x="240" y="2" width="80" height="6" fill="#34A853" />
+    </g>
+  </g>
+</svg>
